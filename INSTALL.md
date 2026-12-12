@@ -21,7 +21,13 @@ gemini skills link ~/skills-hub/skills
 ```
 Weekly refresh: `~/skills-hub/mac/sync.sh` (or `git -C ~/skills-hub pull`). Then `/skills reload`.
 
-### Gemini app (Gems) and other chat bots without skill support
+### Gemini app (gemini.google.com)
+Settings → Навыки (Skills) → Создать → Загрузить: upload `skills/<name>/SKILL.md` plus any other files of that skill folder; then Save. To update: skill menu → «Заменить навык» with the new files.
+- Invoke explicitly with `@<name>` in the chat box (auto-trigger is unreliable).
+- Gemini in a Workspace account does not open external URLs, so pointer-style skills that link to this repo do not work: upload the full SKILL.md.
+- The "Глубокий анализ / Neon" model may refuse with a generic message; use «Авто».
+
+### Gems and other chat bots without skill support
 Create one assistant / Gem per skill with the text of `dist/grok/<name>.md` as its instructions, or load `dist/grok/ALL_SKILLS.md` as a knowledge file and pick the matching section by its `## Skill:` heading.
 
 ### Grok bot and any agent that reads a URL
