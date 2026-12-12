@@ -56,6 +56,10 @@ def main(src_dirs):
         if old.get(name) != new[name]:
             changed.append(name)
     for gone in set(old) - set(new):
+        still_allowed = any(fnmatch.fnmatch(gone, x) for x in pats)
+        if still_allowed and (SKILLS / gone / "SKILL.md").exists():
+            new[gone] = old[gone]  # hub-only skill (not in Claude): keep as is
+            continue
         shutil.rmtree(SKILLS / gone, ignore_errors=True)
         changed.append(f"-{gone}")
     MANIFEST.write_text(json.dumps(new, indent=2, ensure_ascii=False) + "\n")
