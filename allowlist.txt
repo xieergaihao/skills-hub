@@ -1,0 +1,22 @@
+# Which Claude skills go to the hub. One name or glob per line.
+# Only these are exported; everything else stays in Claude.
+# "!skill/path/file" excludes one file inside an allowed skill.
+
+# Общие — безопасно
+grill-me
+show-dont-tell
+skill-creator
+prototype
+ielts-*
+
+# Нужно решение Сергея (содержат голос/личное/Joom-контекст) — раскомментировать по одному
+# stop-slop
+# translator
+# voice-from-meetings
+# travel-search-ru
+# edit-reel
+# pm-daily
+# !pm-daily/references/joom-cases.md
+
+# Не выгружать: рабочие Joom (ID каналов, внутренние хосты), здоровье, финансы,
+# проприетарные встроенные Anthropic (docx, pdf, pptx, xlsx — лицензия запрещает распространение)

@@ -1,0 +1,57 @@
+[
+  {
+    "name": "grill-me",
+    "description": "Interview the user relentlessly about a plan or design until reaching shared understanding, resolving each branch of the decision tree. Use when user wants to stress-test a plan, get grilled on their design, or mentions \"grill me\".",
+    "hash": "784f0dbb7403b0f0"
+  },
+  {
+    "name": "ielts-coach",
+    "description": "Координатор подготовки к IELTS. Ведёт профиль ученика, цель и дату экзамена, строит план занятий, хранит журнал прогресса и направляет в нужный тренажёр. Звать на «начнём подготовку к IELTS», «что мне сегодня делать», «план до экзамена», «мой прогресс», «сколько я сейчас набираю».",
+    "hash": "3c4f037d6c3381d0"
+  },
+  {
+    "name": "ielts-diagnostic",
+    "description": "Стартовая диагностика уровня для IELTS — короткие задания по четырём навыкам и оценка балла по каждому. Звать на «определи мой уровень», «диагностика», «сколько я наберу сейчас», в начале подготовки и раз в 4 недели для контроля.",
+    "hash": "e00191c715af0f4d"
+  },
+  {
+    "name": "ielts-listening",
+    "description": "Тренажёр IELTS Listening — пишет скрипты всех четырёх частей, озвучивает их в голосовом режиме (или готовит аудио), задаёт вопросы, проверяет с учётом правил орфографии и переводит в балл. Звать на «listening», «аудирование», «потренируем слушать», «Part 3 listening».",
+    "hash": "0bcf7aa22b6dc965"
+  },
+  {
+    "name": "ielts-reading",
+    "description": "Тренажёр IELTS Reading — генерирует тексты экзаменационного уровня (Academic или General Training) с вопросами всех типов, проверяет ответы, переводит в балл и разбирает каждую ошибку. Звать на «дай чтение», «reading», «True False Not Given», «matching headings», «тренируем чтение».",
+    "hash": "e6136a85824d529d"
+  },
+  {
+    "name": "ielts-speaking",
+    "description": "Симулятор IELTS Speaking — ведёт интервью как экзаменатор (Part 1, cue card Part 2, discussion Part 3), затем оценивает по четырём критериям и даёт разбор. Лучше всего в голосовом режиме. Звать на «потренируем speaking», «мок по говорению», «дай cue card», «интервью IELTS».",
+    "hash": "c4fd78e75ef1c575"
+  },
+  {
+    "name": "ielts-vocab-errors",
+    "description": "Личный журнал ошибок и словарь для IELTS — собирает ошибки и новые слова из всех тренировок, выдаёт короткие повторы по интервальной схеме, тематическую лексику и грамматические дрилы. Звать на «повтор», «мои ошибки», «слова на сегодня», «лексика по теме», «грамматика», «карточки».",
+    "hash": "b20df8073f97fd04"
+  },
+  {
+    "name": "ielts-writing",
+    "description": "Тренажёр и экзаменатор IELTS Writing — выдаёт задания Task 1 (Academic-графики или GT-письма) и Task 2 (эссе), оценивает по четырём критериям, разбирает ошибки и показывает улучшенную версию. Звать на «дай эссе», «проверь эссе», «оцени мой Task 1», «writing», «письмо для General».",
+    "hash": "0f762cec9a764ae8"
+  },
+  {
+    "name": "prototype",
+    "description": "Build a throwaway prototype to flush out a design before committing to it. Routes between two branches — a runnable terminal app for state/business-logic questions, or several radically different UI variations toggleable from one route. Use when the user wants to prototype, sanity-check a data model or state machine, mock up a UI, explore design options, or says \"prototype this\", \"let me play with it\", \"try a few designs\".",
+    "hash": "aa9d68879fb51af1"
+  },
+  {
+    "name": "show-dont-tell",
+    "description": "Понятные объяснения Сергею: ответ первым, без внутренних терминов, форма под вопрос (было/стало, шкала времени, сравнение, схема потока), числа с масштабом, конкретный пример на одной посылке, один следующий шаг с путём в интерфейсе. Короткая схема прямо в ответе вместо стены текста: план из 3+ шагов, итог сделанного, «как устроено», развилка; скриншот места, когда вопрос «где это в интерфейсе». Не для: интерактивная HTML-схема архитектуры с экспортом (archify), оформленная схема в стиле дизайн-системы (diagram-design), доска Miro (miro-code-explain-on-board), страница или дашборд для коллег (Artifact, artifacts), перевод, переписанный текст от его имени (stop-slop).\\n",
+    "hash": "a72ac40152e7cb95"
+  },
+  {
+    "name": "skill-creator",
+    "description": "Create new skills, modify and improve existing skills, and measure skill performance. Use when users want to create a skill from scratch, edit, or optimize an existing skill, run evals to test a skill, benchmark skill performance with variance analysis, or optimize a skill's description for better triggering accuracy.",
+    "hash": "8c1427b1a9c8c078"
+  }
+]
